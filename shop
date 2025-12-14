@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Reward Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Daily Reward Shop</h1>
+
+    <div class="points-display">
+      <p>Today's Date: <span id="currentDate"></span></p>
+      <p>Your Points: <span id="points">0</span></p>
+      <button onclick="resetPoints()">Reset Points</button>
+    </div>
+
+    <h2>Add a Task</h2>
+    <input type="text" id="newTaskName" placeholder="Task name">
+    <input type="number" id="newTaskPoints" placeholder="Points">
+    <button onclick="addTask()">Add Task</button>
+
+    <h2>Tasks</h2>
+    <div id="tasks" class="tasks"></div>
+
+    <h2>Add a Reward</h2>
+    <input type="text" id="newRewardName" placeholder="Reward name">
+    <input type="number" id="newRewardCost" placeholder="Cost in points">
+    <button onclick="addReward()">Add Reward</button>
+
+    <h2>Shop</h2>
+    <div id="shop" class="shop"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
